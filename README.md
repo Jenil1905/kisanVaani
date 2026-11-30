@@ -221,6 +221,14 @@ Tests cover:
 
 ---
 
+## 👥 Who It Is For & Market Opportunity
+
+- **National Potential User Base (Official Census):** According to the *All India Report on Agriculture Census 2015–16* (Ministry of Agriculture & Farmers Welfare, Government of India, published 2019; `agcensus.nic.in` / `da.gov.in`), India has **146.45 million** operational holdings, of which **86.08%** are small and marginal holdings (up to 2.00 hectares: 68.5% marginal, 17.6% small). *(Note: Operational holdings measure agricultural land units operated, not unique individual farmers, and not all holdings are immediately addressable.)*
+- **Initial Target Segment (Pilot Focus):** Farmers actively selling produce through mandis in proposed initial pilot regions—such as the **Bengaluru–Kolar corridor** or **Central Gujarat**—where regional-language voice guidance and transport-cost comparisons provide immediate value.
+- **Target User Groups:** Small & marginal farmers, mandi-selling growers, Farmer Producer Organizations (FPOs), and agricultural support organizations.
+
+---
+
 ## 🗺️ Future Roadmap
 
 ### Near-Term
